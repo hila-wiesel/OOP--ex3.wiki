@@ -1,5 +1,5 @@
 
-This class implements the abstract class GraphInterface, which represents a directed weighted graph.
+This class implements the abstract class GraphInterface and represents a directed weighted graph.
 
 ## Fields:
 Each object created in this class has private fields:
