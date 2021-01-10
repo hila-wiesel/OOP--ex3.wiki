@@ -23,9 +23,8 @@ The algorithms implemented in this project return the same result as the algorit
 
 Comparison to another implement in java and to the implements by networkx library
 
-
 ![Shortest_Path](https://github.com/hila-wiesel/OOP--ex3.git/images/Shortest Path.png)
-![SCCs](https://github.com/hila-wiesel/OOP--ex3.git/images/Connected Components.png)
+![SCCs](https://github.com/hila-wiesel/OOP--ex3/blob/main/images/SCCs.png)
 ![SCC](https://github.com/hila-wiesel/OOP--ex3.git/images/Connected Component (for id).png)
 
 
