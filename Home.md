@@ -11,7 +11,7 @@ Use the sidebar on the right!
 Have a nice time :)
 
 
-## Comparison to other implements:
+### Comparison to other implements:
 The three main algorithms:
 * shortest_path
 * connected_component for a specific node
