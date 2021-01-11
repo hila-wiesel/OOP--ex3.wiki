@@ -4,9 +4,9 @@ Here you will find details for all the important classes of the project.
 Use the sidebar on the right!
 
 ## for graph class:
-* NodeData
-* DWGraph_DS
-* DWGraph_Algo
+* [Node](https://github.com/hila-wiesel/OOP--ex3/wiki/Node)
+* [DiGraph](https://github.com/hila-wiesel/OOP--ex3/wiki/DiGraph)
+* [GraphAlgo](https://github.com/hila-wiesel/OOP--ex3/wiki/GraphAlgo)
 
 Have a nice time :)
 
@@ -24,8 +24,10 @@ The algorithms implemented in this project return the same result as the algorit
 Comparison to another implement in java and to the implements by networkx library
 
 ![Shortest_Path](https://github.com/hila-wiesel/OOP--ex3/blob/main/images/shortest_path.png)
+ 
 
 ![SCCs](https://github.com/hila-wiesel/OOP--ex3/blob/main/images/SCCs.png)
+
 
 ![SCC](https://github.com/hila-wiesel/OOP--ex3/blob/main/images/SCC.png)
 
