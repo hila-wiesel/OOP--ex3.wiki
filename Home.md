@@ -32,4 +32,6 @@ Comparison to another implement in java and to the implements by networkx librar
 ![SCC](https://github.com/hila-wiesel/OOP--ex3/blob/main/images/SCC.png)
 
 
+--> We can see that this implement in python is slower than in java or in networkx.
 
+This compression run in computer with processor: Intel(R) Core i3-8145U CPU @ 2.10GHz 2.30 GHz, with RAM 8.00 GB.
